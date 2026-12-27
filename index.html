@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      if (
+        location.protocol === "file:" &&
+        !location.pathname.toLowerCase().endsWith("/dist/index.html")
+      ) {
+        location.replace(
+          new URL("./dist/index.html?standalone=1", location.href).href,
+        );
+      }
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="MYJISTE ENTERPRISE provides AC installation, repair, maintenance, and gas refill services in Kumasi, Ghana. Cool Air. No Stress. We Dey!"
+    />
+    <meta name="theme-color" content="#071b3a" />
+    <title>MYJISTE ENTERPRISE | Air Conditioning Services in Kumasi</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
